@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Sayang ❤️</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Sacramento&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- Libraries CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cinematic Overlays -->
+  <div class="vignette"></div>
+  <div class="color-grading"></div>
+  <div class="noise"></div>
+
+  <!-- Loading Screen -->
+  <div id="loading" class="loading-screen">
+    <div class="loader-content">
+      <div class="loader-heart">❤️</div>
+      <div class="loader-text">Menyiapkan Surprise...</div>
+      <div class="loader-bar-wrap">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background Cinematic -->
+  <div class="cinematic-bg">
+    <div class="bg-overlay"></div>
+    <div class="mouse-glow" id="mouse-glow"></div>
+    <div class="grain-overlay"></div>
+    <div class="bokeh-container" id="bokeh-container"></div>
+    <div class="cinematic-overlay"></div>
+    <div class="fog"></div>
+    <div id="particles-js"></div>
+    <div class="sakura-container" id="sakura-container"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- Side Scroll Navigation -->
+  <nav class="side-nav">
+    <div class="nav-dot active" data-target="#welcome"><span>The Beginning</span></div>
+    <div class="nav-dot" data-target="#gift"><span>A Gift for You</span></div>
+    <div class="nav-dot" data-target="#message"><span>Heartfelt Words</span></div>
+    <div class="nav-dot" data-target="#gallery"><span>Your Radiance</span></div>
+    <div class="nav-dot" data-target="#memories-slideshow"><span>Our Story</span></div>
+    <div class="nav-dot" data-target="#open-when"><span>Letters of Love</span></div>
+    <div class="nav-dot" data-target="#timeline"><span>Through Time</span></div>
+    <div class="nav-dot" data-target="#cake"><span>Celebration</span></div>
+    <div class="nav-dot" data-target="#wishes"><span>Aspirations</span></div>
+    <div class="nav-dot" data-target="#final"><span>Forever</span></div>
+  </nav>
+
+  <!-- Audio -->
+  <audio id="bg-music" loop preload="auto" src="assets/bgm.mp4"></audio>
+
+  <!-- Top Navigation -->
+  <header class="top-nav">
+    <div class="nav-left">
+      <!-- Spotify Style Music Card -->
+      <div id="spotify-card" class="spotify-card-premium glass-premium">
+        <div class="spotify-img">
+          <img src="assets/photos/p1.jpg" alt="Album Art">
+          <div class="spotify-play-overlay-gold">
+            <i data-lucide="play" id="spotify-icon-main"></i>
+          </div>
+        </div>
+        <div class="spotify-info">
+          <div class="spotify-text-scroll">
+            <span class="spotify-title-gold">Anugrah Terindah ❤️</span>
+          </div>
+          <span class="spotify-artist-gold">Our Sacred Melody</span>
+          <!-- Music Visualizer -->
+          <div class="spotify-visualizer-premium" id="visualizer">
+            <div class="visualizer-bar-gold"></div>
+            <div class="visualizer-bar-gold"></div>
+            <div class="visualizer-bar-gold"></div>
+            <div class="visualizer-bar-gold"></div>
+            <div class="visualizer-bar-gold"></div>
+          </div>
+          <div class="spotify-progress-container-gold">
+            <div class="spotify-progress-bar-gold" id="spotify-progress"></div>
+          </div>
+        </div>
+        <button id="music-toggle-mini" class="spotify-control-gold">
+          <i data-lucide="play" class="icon" id="music-icon-mini"></i>
+        </button>
+      </div>
+    </div>
+    <div class="nav-tag-premium glass-premium">
+      <i data-lucide="crown" class="icon-gold-crown"></i>
+      <span class="text-gold">For My Queen</span>
+    </div>
+  </header>
+
+  <!-- Main App -->
+  <main id="app">
+    
+    <!-- Hero Section -->
+    <section id="welcome" class="hero-section active">
+      <div class="hero-container">
+        <!-- Left Side: Content -->
+        <div class="hero-content">
+          <div class="hero-header" data-aos="fade-up" data-aos-duration="1500">
+            <p class="hero-subtitle">A Tribute to <span class="highlight-gold">the One I Love</span></p>
+            <h1 class="hero-title reveal-text">
+              <span><span>Eternal</span></span>
+              <span><span>Elegance</span></span>
+              <span class="hero-name-gold"><span>Happy Birthday, Sayang ❤️</span></span>
+            </h1>
+          </div>
+          
+          <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+            Dalam setiap detak jantungku, namamu bergema. Situs ini adalah perwujudan cintaku yang tak terhingga untukmu di hari istimewamu.
+          </p>
+
+          <div class="hero-quote-card glass-premium" data-aos="fade-up" data-aos-delay="500">
+            <div class="quote-icon-gold"><i data-lucide="sparkles"></i></div>
+            <p class="quote-text">Engkau adalah <span class="highlight-gold">mahakarya</span> terindah yang pernah Tuhan lukiskan dalam hidupku.</p>
+          </div>
+
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="700">
+            <div class="magnetic-wrap">
+              <button id="start-btn" class="btn-premium glowing-gold magnetic">
+                Explore Our Story ❤️ <i data-lucide="heart" class="heart-icon"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Visual (Desktop Only) -->
+        <div class="hero-visual" data-aos="zoom-out" data-aos-duration="2000">
+          <div class="visual-wrapper">
+            <div class="visual-card-premium">
+              <img src="assets/photos/p1.jpg" alt="Romantic Moment" class="visual-img">
+              <div class="visual-overlay-gold"></div>
+            </div>
+            <div class="floating-badge-gold glass-premium">
+              <i data-lucide="crown"></i>
+              <span>My Queen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator-premium" data-aos="fade-in" data-aos-delay="1200">
+        <div class="scroll-line"></div>
+        <span>Begin the Journey</span>
+      </div>
+    </section>
+
+    <!-- Gift Section -->
+    <section id="gift" class="section">
+      <div class="container text-center">
+        <h2 class="section-title" data-aos="fade-up">A Precious Token ❤️</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Sebuah kejutan kecil untuk melambangkan betapa berharganya dirimu bagiku.</p>
+        <div class="gift-box-wrapper-premium" data-aos="zoom-in" data-aos-duration="1500">
+          <div class="gift-box-premium">
+            <div class="lid-premium"></div>
+            <div class="gift-glow-gold"></div>
+          </div>
+          <button id="open-gift-btn" class="btn-premium glowing-gold">Unveil Your Surprise ❤️</button>
+        </div>
+        <p class="hint-premium" data-aos="fade-up" data-aos-delay="400">Sentuh untuk membuka kotak kebahagiaanmu</p>
+      </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="section">
+      <div class="container">
+        <div class="glass-premium message-card-premium">
+          <div class="message-decoration">
+            <i data-lucide="heart" class="heart-icon-floating"></i>
+          </div>
+          <h2 class="card-title-premium">A Letter from My Soul</h2>
+          <div id="typed-text" class="typed-content-premium"></div>
+          
+          <!-- New Message Photo Heart Container -->
+          <div class="message-heart-mosaic-premium" id="message-heart-mosaic"></div>
+          
+          <div id="countdown" class="countdown-timer-premium"></div>
+          <div class="card-actions">
+            <button id="show-letter-btn" class="btn-premium">Read the Full Letter</button>
+            <button id="to-gallery-btn" class="btn-secondary-premium">View Your Radiance ❤️</button>
+          </div>
+        </div>
+        <!-- Right Side: Visual (Desktop Only) -->
+        <div class="message-visual-premium" data-aos="fade-left">
+          <div class="message-image-frame">
+            <img src="assets/photos/p2.jpg" alt="Memory" class="visual-img">
+            <div class="frame-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gadisku Section (Premium Swiper Coverflow) -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">The Essence of You 🌸</h2>
+        <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">Sebuah galeri yang didedikasikan untuk keanggunan dan pesonamu yang abadi.</p>
+        <div class="swiper premium-swiper" data-aos="fade-up" data-aos-delay="200">
+          <div class="swiper-wrapper" id="swiper-wrapper-gadisku">
+            <!-- Slides will be generated by JS -->
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-next-gold"></div>
+          <div class="swiper-button-prev-gold"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Memories Slideshow Section -->
+    <section id="memories-slideshow" class="section">
+      <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">Memories of Us ❤️</h2>
+        <div class="slideshow-container glass" data-aos="zoom-in">
+          <div id="slideshow-frame" class="slideshow-frame">
+            <img id="slideshow-img" src="" alt="Memory">
+            <div class="slideshow-overlay">
+              <p id="slideshow-caption" class="slideshow-caption"></p>
+            </div>
+            <div class="slideshow-progress-bar">
+              <div id="slideshow-progress" class="slideshow-progress"></div>
+            </div>
+          </div>
+          <div class="slideshow-controls">
+            <button id="prev-slide" class="slide-btn"><i data-lucide="chevron-left"></i></button>
+            <button id="pause-play-slide" class="slide-btn"><i data-lucide="pause"></i></button>
+            <button id="next-slide" class="slide-btn"><i data-lucide="chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open When Letters Section -->
+    <section id="open-when" class="section">
+      <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">Sacred Letters ✉️</h2>
+        <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">Buka saat kau merindukan dekapanku, saat lelah melanda, atau saat kebahagiaan ingin kau bagi. Aku selalu ada di sini, dalam setiap kata yang kutulis.</p>
+        
+        <div class="letters-grid-premium">
+          <!-- Letter 1: SEDIH -->
+          <div class="letter-item-premium glass-premium" data-aos="zoom-in" data-aos-delay="200" onclick="openLetter('sad')">
+            <div class="envelope-premium">
+              <div class="envelope-flap-premium"></div>
+              <div class="envelope-paper-premium">
+                <i data-lucide="cloud-rain" class="icon-gold"></i>
+              </div>
+            </div>
+            <span class="letter-label-gold">When You are Sad</span>
+          </div>
+          <!-- Letter 2: BAHAGIA -->
+          <div class="letter-item-premium glass-premium" data-aos="zoom-in" data-aos-delay="300" onclick="openLetter('happy')">
+            <div class="envelope-premium">
+              <div class="envelope-flap-premium"></div>
+              <div class="envelope-paper-premium">
+                <i data-lucide="sun" class="icon-gold"></i>
+              </div>
+            </div>
+            <span class="letter-label-gold">When You are Happy</span>
+          </div>
+          <!-- Letter 3: KANGEN -->
+          <div class="letter-item-premium glass-premium" data-aos="zoom-in" data-aos-delay="400" onclick="openLetter('miss')">
+            <div class="envelope-premium">
+              <div class="envelope-flap-premium"></div>
+              <div class="envelope-paper-premium">
+                <i data-lucide="heart" class="icon-gold"></i>
+              </div>
+            </div>
+            <span class="letter-label-gold">When You Miss Me</span>
+          </div>
+          <!-- Letter 4: LELAH -->
+          <div class="letter-item-premium glass-premium" data-aos="zoom-in" data-aos-delay="500" onclick="openLetter('tired')">
+            <div class="envelope-premium">
+              <div class="envelope-flap-premium"></div>
+              <div class="envelope-paper-premium">
+                <i data-lucide="battery-low" class="icon-gold"></i>
+              </div>
+            </div>
+            <span class="letter-label-gold">When You are Tired</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memory Timeline Section -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">A Journey Through Time ❤️</h2>
+        <p class="section-subtitle text-center" data-aos="fade-up" data-aos-delay="100">Setiap babak dalam hidupmu adalah langkah menuju keindahan yang kita miliki saat ini.</p>
+        <div class="timeline-container">
+          <div class="timeline-line">
+            <div class="timeline-line-glow" id="timeline-glow"></div>
+          </div>
+          
+          <!-- 👶 Lahir -->
+          <div class="timeline-item left" data-aos="fade-right">
+            <div class="year-marker-gold">The Beginning</div>
+            <div class="timeline-dot-gold"><i data-lucide="sparkles"></i></div>
+            <div class="timeline-content glass-premium">
+              <div class="timeline-photo-wrapper">
+                <img src="assets/photos/p7.jpg" alt="Lahir" class="timeline-img">
+              </div>
+              <span class="timeline-date-gold">The Day You Were Born</span>
+              <h3>A Star is Born 👶</h3>
+              <p>Dunia menjadi jauh lebih indah saat engkau menghembuskan napas pertama. Engkau adalah anugerah yang telah lama dinanti. ❤️</p>
+            </div>
+          </div>
+
+          <!-- 📚 Masa SD -->
+          <div class="timeline-item right" data-aos="fade-left">
+            <div class="year-marker-gold">Innocence</div>
+            <div class="timeline-dot-gold"><i data-lucide="star"></i></div>
+            <div class="timeline-content glass-premium">
+              <div class="timeline-photo-wrapper">
+                <img src="assets/photos/p8.jpg" alt="Masa SD" class="timeline-img">
+              </div>
+              <span class="timeline-date-gold">Childhood Dreams</span>
+              <h3>Sweet Memories 📚</h3>
+              <p>Langkah-langkah kecil yang penuh rasa ingin tahu, membangun fondasi bagi jiwa yang luar biasa seperti sekarang. 🎒</p>
+            </div>
+          </div>
+
+          <!-- 🎒 SMP -->
+          <div class="timeline-item left" data-aos="fade-right">
+            <div class="year-marker-gold">Discovery</div>
+            <div class="timeline-dot-gold"><i data-lucide="compass"></i></div>
+            <div class="timeline-content glass-premium">
+              <div class="timeline-photo-wrapper">
+                <img src="assets/photos/p9.jpg" alt="SMP" class="timeline-img">
+              </div>
+              <span class="timeline-date-gold">Finding Your Path</span>
+              <h3>Growing Graces 🎒</h3>
+              <p>Mulai menemukan jati diri dan bakat terpendam, bersinar dengan keunikanmu sendiri yang mempesona. ✨</p>
+            </div>
+          </div>
+
+          <!-- 🏫 SMA -->
+          <div class="timeline-item right" data-aos="fade-left">
+            <div class="year-marker-gold">Radiance</div>
+            <div class="timeline-dot-gold"><i data-lucide="flower-2"></i></div>
+            <div class="timeline-content glass-premium">
+              <div class="timeline-photo-wrapper">
+                <img src="assets/photos/p10.jpg" alt="SMA" class="timeline-img">
+              </div>
+              <span class="timeline-date-gold">Blooming Beauty</span>
+              <h3>Elegant Youth 🏫</h3>
+              <p>Masa di mana pesonamu mulai merekah, menjadi sosok yang tak hanya cantik parasnya, tapi juga hatinya. 🌸</p>
+            </div>
+          </div>
+
+          <!-- 🎓 Kuliah -->
+          <div class="timeline-item left" data-aos="fade-right">
+            <div class="year-marker-gold">Ambition</div>
+            <div class="timeline-dot-gold"><i data-lucide="graduation-cap"></i></div>
+            <div class="timeline-content glass-premium">
+              <div class="timeline-photo-wrapper">
+                <img src="assets/photos/p5.jpg" alt="Kuliah" class="timeline-img">
+              </div>
+              <span class="timeline-date-gold">Chasing Horizons</span>
+              <h3>The Visionary 🎓</h3>
+              <p>Berjuang dengan gigih mengejar cita-cita, membuktikan bahwa kecantikan dan kecerdasan adalah paduan yang sempurna. 💼</p>
+            </div>
+          </div>
+
+          <!-- ❤️ Bertemu Aku -->
+          <div class="timeline-item right" data-aos="fade-left">
+            <div class="year-marker-gold">Destiny</div>
+            <div class="timeline-dot-gold"><i data-lucide="heart"></i></div>
+            <div class="timeline-content glass-premium">
+              <div class="timeline-photo-wrapper">
+                <img src="assets/photos/p1.jpg" alt="Bertemu Aku" class="timeline-img">
+              </div>
+              <span class="timeline-date-gold">Our Sacred Meeting</span>
+              <h3>When Paths Crossed ❤️</h3>
+              <p>Momen paling bersejarah dalam hidupku, saat semesta akhirnya mengizinkanku menemukan separuh jiwaku padamu. ✨</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Cake Section -->
+    <section id="cake" class="section">
+      <div class="container text-center">
+        <h2 class="section-title" data-aos="fade-up">A Wish Upon a Flame 🎂</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Tiup lilinnya dan biarkan doa-doamu terbang tinggi menuju langit kebahagiaan.</p>
+        <div class="cake-container-premium" data-aos="zoom-in">
+          <div class="cake-premium">
+            <div class="plate-premium"></div>
+            <div class="layer-premium layer-bottom-gold"></div>
+            <div class="layer-premium layer-middle-gold"></div>
+            <div class="layer-premium layer-top-gold"></div>
+            <div class="icing-premium"></div>
+            <div class="candle-gold">
+              <div class="flame-gold" id="flame"></div>
+            </div>
+          </div>
+          <button id="blow-btn" class="btn-premium glowing-gold mt-4">Make a Wish ❤️</button>
+        </div>
+        <p class="hint-premium">Pejamkan matamu, ucapkan keinginanmu, dan tiup lilin sucinya</p>
+      </div>
+    </section>
+
+    <!-- Wishes Wall Section (Now after Cake) -->
+    <section id="wishes" class="section">
+      <div class="container text-center">
+        <h2 class="section-title" data-aos="fade-up">Aspirations & Blessings ✨</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Untaian doa yang kupanjatkan setiap malam, kini terangkum indah hanya untukmu.</p>
+        <div class="wishes-single-container">
+          <div id="active-wish-card" class="glass-premium wish-card-premium active-single">
+            <span id="active-wish-icon" class="wish-icon-gold">🌟</span>
+            <p id="active-wish-text" class="wish-text-premium"></p>
+          </div>
+          <div class="wishes-actions mt-4">
+            <button id="next-wish-btn" class="btn-premium glowing-gold" style="display: none;">Hear Next Wish ✨</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Section -->
+    <section id="final" class="section">
+      <div class="container center">
+        <!-- Photo Heart Mosaic Container -->
+        <div class="heart-mosaic-container-premium" id="heart-mosaic"></div>
+        
+        <div class="glass-premium final-card-premium" data-aos="zoom-in">
+          <h2 class="final-title-premium">Always & Forever ❤️</h2>
+          <p class="final-text-premium">
+            Cintaku padamu bukanlah sekadar kata-kata, melainkan janji yang terukir di setiap helai napasku. 
+            Terima kasih telah menjadi alasan di balik setiap kebahagiaan yang kurasakan. 
+            Apapun yang terjadi esok, ingatlah bahwa hatiku akan selalu menjadi rumah bagimu.
+          </p>
+          <div class="final-actions">
+            <button id="restart-btn" class="btn-premium">Relive Our Journey ❤️</button>
+            <button id="show-credits-btn" class="btn-secondary-premium">The Story Behind ❤️</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Movie Credits Overlay -->
+      <div id="movie-credits" class="movie-credits-premium">
+        <div class="credits-content-premium">
+          <h2 class="credits-title-premium">The Sacred Symphony</h2>
+          <div class="credits-section-premium">
+            <h3>Directed By</h3>
+            <p>Destiny & Eternal Love</p>
+          </div>
+          <div class="credits-section-premium">
+            <h3>Starring</h3>
+            <p>The Most Radiant Muse (You)</p>
+            <p>The Eternal Guardian (Me)</p>
+          </div>
+          <div class="credits-section-premium">
+            <h3>Location</h3>
+            <p>Every Beautiful Moment We Shared</p>
+          </div>
+          <div class="credits-section-premium">
+            <h3>Music</h3>
+            <p>The Rhythm of My Heartbeats for You</p>
+          </div>
+          <div class="credits-section-premium">
+            <h3>Special Gratitude</h3>
+            <p>The Almighty Creator</p>
+            <p>Your Wonderful Parents</p>
+            <p>Every Smile You Gift to Me</p>
+          </div>
+          <div class="credits-footer-premium">
+            <p>Terima kasih telah mengizinkanku menjadi bagian dari semestamu.</p>
+            <h1 class="credits-final-love-premium">I Love You, Forever & Always ❤️</h1>
+          </div>
+          <button class="close-credits-premium">Back to Forever ❤️</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Letter -->
+  <div id="letter-modal" class="modal">
+    <div class="modal-content glass">
+      <button class="close-modal">✕</button>
+      <h3>Surat Cintaku</h3>
+      <div class="letter-body">
+        <p>Sayangku,</p>
+        <p>Hari ini aku menulis dari hati yang paling dalam. Kau memberi warna pada setiap hariku — tawa, pelukan, dan dukunganmu adalah hadiah terindah.</p>
+        <p>Semoga setiap langkahmu diberkati, setiap rencanamu tercapai, dan aku selalu menjadi bagian dari cerita indahmu.</p>
+        <p>Dengan segala cinta,</p>
+        <p><strong>Selamanya Milikmu ❤️</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quote Overlay -->
+  <div id="quote-overlay" class="quote-overlay">
+    <div class="quote-card-inner">
+      <p id="quote-text-large" class="quote-large-text"></p>
+      <button class="close-quote" onclick="hideQuote()">Tutup ❤️</button>
+    </div>
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  
+  <script src="script.js"></script>
+</body>
+</html>
